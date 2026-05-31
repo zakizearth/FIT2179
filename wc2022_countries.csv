@@ -1,4 +1,4 @@
-country_name,team,group,group_points,goals_scored,status_label
+country_name,team,group,group_points,goals_scored,wc_status
 Netherlands,Netherlands,A,7,5,Tournament Participant
 Senegal,Senegal,A,6,5,Tournament Participant
 Ecuador,Ecuador,A,4,4,Tournament Participant
@@ -6,7 +6,7 @@ Qatar,Qatar,A,0,1,Tournament Participant
 United Kingdom,England & Wales,B,8,10,Tournament Participant
 United States of America,United States,B,5,2,Tournament Participant
 Iran,IR Iran,B,3,4,Tournament Participant
-Argentina,Argentina,C,6,15,Argentina (Champions 🏆)
+Argentina,Argentina,C,6,15,Argentina (Champions)
 Poland,Poland,C,4,2,Tournament Participant
 Mexico,Mexico,C,4,2,Tournament Participant
 Saudi Arabia,Saudi Arabia,C,3,3,Tournament Participant
